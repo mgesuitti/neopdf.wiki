@@ -7,7 +7,9 @@ Sería recomendable utilizar la librería [neofactura](https://github.com/neocom
 ## ¿Cómo le enviamos los datos a neopdf?
 
 `$pdf = new PDFVoucher($voucher, $config);`
+
 `$pdf->emitirPDF($logo_path);`
+
 `pdf->Output("nombre_archivo.pdf");`
 
 **$voucher** sería el mismo arreglo que enviamos a neofactura para obtener el CAE.
